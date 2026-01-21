@@ -1,1 +1,1 @@
-conflict solved
+name="conflict solved"
